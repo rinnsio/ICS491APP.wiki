@@ -34,6 +34,37 @@ The main entry is at the login.java class,
 so all you need to do is to run the login.class that compiled with login.java.
 It will show up the GUI for user;
 
+***
+**Step 4** : 
+When the app starts up, enter a valid user name and password.
+
+![](http://i62.tinypic.com/2qk0x34.jpg)
 
 ***
+**Step 5** : 
+Hit the login button to view the log.
+
+![](http://i58.tinypic.com/2620ebm.jpg)
+
+***
+**Step 6** : 
+Enter a valid pass code to time in.
+
+![](http://i61.tinypic.com/21dkaa1.jpg)
+
+***
+**Step 7** : 
+Click OK to time in.
+
+![](http://i61.tinypic.com/3589yio.jpg)
+
+***
+**Step 8** : 
+Enter a valid pass code and click OK to time out.
+
+![](http://i61.tinypic.com/ndk95h.jpg)
+
+***
+
+
 Enjoy using our Minions Clock-in System!
