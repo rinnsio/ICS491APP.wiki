@@ -2,7 +2,7 @@ All of the code necessary to run our program is located in the repository and ca
 
 ***
  
-Step 1: You need to compile
+**Step 1**: You need to compile
        ColorTable.java
        PaystubLogin.java
        PaystubRetriever.java
@@ -13,7 +13,7 @@ Step 1: You need to compile
        logs.java
 
 ***
-Step 2:
+**Step 2**:
 the program uses a local database which must be imported or created manually.  There is a sample database included in the file path:
  ICS491Project/src/clockinsystem/minions.sql
 The easiest way to import this file on both Windows and Linux would be to have a database called “minions” on a local sql server, make sure the active directory is where the file is, then enter the following command:
@@ -28,7 +28,7 @@ String databaseUsername = "root";
 String databasePassword = "";
 
 ***
-Step 3 : 
+**Step 3** : 
 The main entry is at the login.java class. 
 So all you need to do is to run the login.class that created by login.java
 it will show up the GUI for user;
