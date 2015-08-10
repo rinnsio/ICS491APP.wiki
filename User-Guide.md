@@ -1,4 +1,5 @@
-All of the code necessary to run our program is located in the repository and can be easily run when pulled as a project and executed.
+All of the code necessary to run our program is located in the repository and can be easily run when pulled as a project and executed in IDE. You can also manually compile all the java file and run it in command line,
+To run our program, please follow our steps:
 
 ***
  
