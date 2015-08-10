@@ -13,8 +13,22 @@ Step 1: You need to compile
        logs.java
 
 ***
-Step2 :
-The one small exception is that the program uses a local database which must be imported or created manually.  There is a sample database included in the file path:
+Step 2:
+the program uses a local database which must be imported or created manually.  There is a sample database included in the file path:
  ICS491Project/src/clockinsystem/minions.sql
 The easiest way to import this file on both Windows and Linux would be to have a database called “minions” on a local sql server, make sure the active directory is where the file is, then enter the following command:
-mysql -u username -ppassword -h localhost minions < minions.sql
+mysql -u username -p password -h localhost minions < minions.sql
+
+In our PaystubLogin.java
+we use below login information to connect to the local database, 
+you change it if your database port is different:
+
+String database = "jdbc:mysql://localhost:3306/minions";
+String databaseUsername = "root";
+String databasePassword = "";
+
+***
+Step 3 : 
+The main entry is at the login.java class. 
+So all you need to do is to run the login.class that created by login.java
+it will show up the GUI for user;
