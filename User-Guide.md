@@ -29,6 +29,6 @@ String databasePassword = "";
 
 ***
 **Step 3** : 
-The main entry is at the login.java class. 
-So all you need to do is to run the login.class that created by login.java
-it will show up the GUI for user;
+The main entry is at the login.java class, 
+so all you need to do is to run the login.class that compiled with login.java.
+It will show up the GUI for user;
